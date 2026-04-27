@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    
+    background-color: #091921;
+}
+
+main{
+    background-color:#0C2734;
+    font-family: sans-serif;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-rows: auto;
+    max-width:1000px;
+    width: 400px;
+    height: 600px;
+    margin: 0 auto;
+    font-size: 25px;
+    column-gap: 5px;
+    row-gap: 5px;
+    
+}
+
+.screen{
+    background-color: aliceblue;
+    margin-top: 10px;
+    grid-column: span 4;
+    align-content: center;  
+}
+
+.clear{
+    display: grid;
+    background-color: red;
+    color: white;
+    grid-column: span 2;
+    align-items: center;
+    justify-items: center;
+    border: 1px solid grey;
+    border-radius: 5px; 
+
+}
+
+.plus{
+    color: white;
+    grid-row: span 2;
+    align-items: center;
+    justify-items: center;
+    display: grid;
+     border: 1px solid grey;
+     border-radius: 5px;  
+}
+
+.equals{
+    display: grid;
+    color: white;
+    background-color: #FFA500;
+    align-items: center;
+    justify-items: center;
+    border-radius: 5px;
+    border: 2px solid gray;
+}
+
+.others {
+    display: grid;
+    color: white;
+    align-items: center;
+    justify-items: center;
+    border: 1px solid grey;
+    border-radius: 2px;
+}

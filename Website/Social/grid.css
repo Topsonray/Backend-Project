@@ -1,0 +1,27 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#d9e3ec;
+}
+
+.container{
+    display:grid;
+
+    grid-template-columns:
+        80px
+        1fr
+        1fr
+        320px;
+
+    grid-template-rows:
+        70px
+        auto;
+
+    grid-template-areas:
+        "sidebar topbar topbar topbar"
+        "sidebar feed-left feed-right suggestions";
+
+    gap:20px;
+}
+
+

@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f3ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+    'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.form-container {
+  background-color: #fff;
+  padding: 40px;
+}
+
+.form-title {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-title p {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 12px;
+}
+
+.form-group input {
+  display: inline-block;
+  padding: 12px 15px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.form-group input:focus {
+  outline: none;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+button {
+  background-color: black;
+  color: white;
+  width: 20vw;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  margin-top: 20px;
+  text-align:center;
+  font-size: 20px;
+  display: inline-block;
+  transition-duration: 1s;
+
+}
+
+button:hover{
+  background-color: gray;
+}
+
+.check-box{
+  display: flex;
+  /* justify-content:start; */
+  margin: 0;
+  padding: 10px;
+  gap: 10px;
+}
+
+.remember-me{
+  padding-left: 0px;
+  padding-right: 40px;
+  padding-top: 20px;
+  font-size: 13px;
+
+}
+
+.forget-pwd{
+  padding: 20px;
+  padding-left: 20px;
+ 
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin-top: 18px;
+  color: #666;
+  font-size: 14px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #bbb;
+}
+
+.divider span {
+  padding: 0 10px;
+  white-space: nowrap;
+}

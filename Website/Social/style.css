@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    justify-content: center;
+    
+}
+
+
+header{
+    background-color: #ffff;
+    padding: 10px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 40px;
+}
+
+.icon{
+    position: relative;
+    color: #777;
+    font-size: 22px;
+    transition: 0.3s ease;
+    text-decoration: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}
+
+.notification .chat-num{
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 40px;  
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* GRID SECTION */
+
+main{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 2fr 1fr;
+    grid-template-rows: 180px 400px 180px;
+    height: 100vh;
+    margin: 0 auto;
+}
+
+aside{
+    display: grid;
+    background: linear-gradient(to bottom, #023ef4, #3d6ef0);
+    grid-template-rows:repeat(5, 50px);
+    color: white;
+    align-items: center;
+    gap: 5px;
+    height: 700px;
+    width: 100%;
+
+    }
+
+    aside a{
+        text-decoration: none;
+        color: white;
+    }
+
+    aside a .ph{
+        display: grid;
+        color: white;
+        font-size: 25px;
+        font-weight: 20;
+        justify-content: center;
+    }
+
+    .post-box{
+        display: grid;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        gap: 20px;
+        position: relative;
+        height: 150px;
+    }
+
+    textarea{
+        width: 100%;
+        height: 120px;
+        padding: 20px;
+        padding-bottom: 60px; /* space for icons */
+        border-radius: 8px;
+        border: 1px solid #ddd;
+         resize: none;
+        font-size: 16px;
+        
+    }
+
+    .icons-left{
+        position: absolute;
+        bottom: 15px;
+        left: 30px;
+        display: flex;
+        gap: 15px;
+    }
+
+   .right button {
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #2f6fed;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: #244cc7;
+}
+
+div .ads-post{
+    display: grid;
+    grid-column: 2 / span 1;
+    background-color: #023ef4;
+    grid-row: 2 / span 1;
+}
+    
+
+
+
+
+
